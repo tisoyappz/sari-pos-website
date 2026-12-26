@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sari POS — Fast Offline Point of Sale for Sari-Sari Stores</title>
+  <meta
+    name="description"
+    content="Sari POS is a fast, 100% offline Android Point of Sale app for Philippine sari-sari stores and mini-groceries. Try the interactive live demo for checkout, barcode scanning, inventory, and utang tracking."
+  />
+  <meta property="og:title" content="Sari POS — Fast Offline POS for Sari-Sari Stores" />
+  <meta property="og:description" content="Try the interactive Sari POS live demo. 100% offline checkout, barcode scanner, utang tracker, reports, and thermal receipts." />
+  <meta property="og:image" content="assets/images/feature-graphic.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/images/app-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sari POS Home">
+        <img src="assets/images/app-icon.png" alt="Sari POS logo" class="brand-logo" width="38" height="38" />
+        <div class="brand-text">
+          <span class="brand-name">Sari POS</span>
+          <span class="brand-tag">by Tisoy Apps</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#demo">Live Demo</a>
+        <a href="#features">Features</a>
+        <a href="#guides">How-To Guides</a>
+        <a href="#screens">Screens</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle Light / Dark Mode">
+          <span class="theme-icon-sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon-moon" aria-hidden="true">🌙</span>
+        </button>
+        <a class="btn btn-primary btn-sm desktop-only" href="#demo">Try Live Demo</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#demo" class="drawer-link">Live Demo</a>
+      <a href="#features" class="drawer-link">Features</a>
+      <a href="#guides" class="drawer-link">How-To Guides</a>
+      <a href="#screens" class="drawer-link">App Screens</a>
+      <a href="#pricing" class="drawer-link">Free vs Pro</a>
+      <a href="#faq" class="drawer-link">FAQ &amp; Support</a>
+      <a href="privacy-policy.html" class="drawer-link">Privacy Policy</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            100% Offline Android POS &bull; Built for Philippine Sari-Sari Stores
+          </div>
+          <h1>Sell faster behind the counter&mdash;<span class="text-accent">even without Wi-Fi.</span></h1>
+          <p class="hero-subtitle">
+            Sari POS turns any everyday Android phone into a fast, reliable checkout counter. Scan barcodes offline,
+            accept Cash, GCash, Maya, or Split Payments, track customer <em>utang</em>, and print receipts&mdash;with zero monthly fees.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#demo">
+              ▶ Launch Interactive Demo
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#guides">
+              Read How-To Guides
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>100% Offline</strong>
+              <span>Works with zero data</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Free to Start</strong>
+              <span>Up to 30 items &amp; unlimited scans</span>
+            </div>
+            <div class="highlight-item">
+              <strong>₱249 One-Time</strong>
+              <span>Optional Pro, no subscriptions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-phone-wrap">
+            <div class="floating-chip chip-top">
+              <span class="chip-icon">⚡</span>
+              <div>
+                <strong>Best-sellers rise to top</strong>
+                <small>Tap &amp; checkout in seconds</small>
+              </div>
+            </div>
+            <div class="phone-showcase-frame">
+              <img
+                src="assets/images/screenshots/02-order-screen.png"
+                alt="Sari POS Order counter screen showing items, prices, stock badges, and basket bar"
+                class="hero-screenshot"
+              />
+            </div>
+            <div class="floating-chip chip-bottom">
+              <span class="chip-icon">🧾</span>
+              <div>
+                <strong>Cash, GCash, Maya &amp; Utang</strong>
+                <small>Instant change + digital receipts</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Demo Hub -->
+    <section class="section demo-section" id="demo">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Interactive System Demo</span>
+          <h2>Try Sari POS live right in your browser</h2>
+          <p>
+            Pick a guided walkthrough on the left or tap freely inside the simulator on the right. Every sale updates
+            stock counts, logs today's transactions, and adjusts customer <em>utang</em> balances in real time.
+          </p>
+        </div>
+
+        <div class="demo-layout">
+          <!-- Left: Guided Missions & Controls -->
+          <div class="demo-guide-panel">
+            <div class="mission-tabs" role="tablist" aria-label="Interactive demo missions">
+              <button class="mission-tab active" role="tab" aria-selected="true" data-mission="cash">
+                <span class="mission-num">1</span>
+                <span>Cash Checkout</span>
+              </button>
+              <button class="mission-tab" role="tab" aria-selected="false" data-mission="barcode">
+                <span class="mission-num">2</span>
+                <span>Barcode &amp; Split Pay</span>
+              </button>
+              <button class="mission-tab" role="tab" aria-selected="false" data-mission="credit">
+                <span class="mission-num">3</span>
+                <span>Utang &amp; Payment</span>
+              </button>
+              <button class="mission-tab" role="tab" aria-selected="false" data-mission="inventory">
+                <span class="mission-num">4</span>
+                <span>Add &amp; Restock Item</span>
+              </button>
+            </div>
+
+            <div class="mission-card">
+              <div class="mission-card-head">
+                <div>
+                  <span class="mission-badge" id="missionBadge">GUIDED DEMO 1</span>
+                  <h3 id="missionTitle">Take a Fast Cash Order</h3>
+                </div>
+                <span class="mission-progress-pill" id="missionProgressPill">0 / 4 steps</span>
+              </div>
+
+              <p class="mission-desc" id="missionDesc">
+                Learn how a cashier rings up items, calculates customer change, and issues a digital receipt in seconds.
+              </p>
+
+              <ol class="mission-steps" id="missionStepsList"></ol>
+
+              <div class="mission-tip" id="missionTip">
+                <strong>Tip:</strong> Tap directly inside the phone screen, or press <em>Show Next Step</em> to watch Sari POS perform it for you.
+              </div>
+
+              <div class="mission-actions">
+                <button class="btn btn-primary" id="autoStepBtn" type="button">
+                  ✨ Show Next Step
+                </button>
+                <button class="btn btn-ghost" id="resetDemoBtn" type="button">
+                  ↺ Reset Demo Data
+                </button>
+              </div>
+            </div>
+
+            <!-- Live Sandbox Telemetry -->
+            <div class="demo-stats-strip">
+              <div class="stat-pill">
+                <span class="stat-label">Simulated Sales Today</span>
+                <strong id="telemetrySales">₱614.00</strong>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-label">Total Utang Receivable</span>
+                <strong id="telemetryCredit">₱3,100.00</strong>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-label">Catalog Items</span>
+                <strong id="telemetryItems">9 items</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Playable Phone Simulator -->
+          <div class="simulator-stage">
+            <div class="phone-device" id="phoneDevice" aria-label="Interactive Sari POS phone simulator">
+              <!-- Status Bar -->
+              <div class="phone-statusbar">
+                <span>12:06</span>
+                <div class="phone-camera-notch" aria-hidden="true"></div>
+                <span class="status-badges">Offline Mode &bull; 100%</span>
+              </div>
+
+              <!-- Dynamic App Screen -->
+              <div class="phone-viewport" id="simViewport">
+                <!-- Rendered by js/demo.js -->
+              </div>
+
+              <!-- Modal Layer Inside Phone -->
+              <div class="sim-modal-backdrop" id="simModalBackdrop" hidden>
+                <div class="sim-modal-sheet" id="simModalContent" role="dialog" aria-modal="true"></div>
+              </div>
+
+              <!-- Toast Notification Inside Phone -->
+              <div class="sim-toast" id="simToast" role="status" aria-live="polite" hidden></div>
+
+              <!-- Bottom Navigation Bar -->
+              <nav class="sim-bottom-nav" aria-label="Simulator navigation">
+                <button class="sim-nav-btn active" data-sim-tab="order" type="button">
+                  <span class="sim-nav-icon" aria-hidden="true">🛍️</span>
+                  <span>Order</span>
+                </button>
+                <button class="sim-nav-btn" data-sim-tab="inventory" type="button">
+                  <span class="sim-nav-icon" aria-hidden="true">📦</span>
+                  <span>Inventory</span>
+                </button>
+                <button class="sim-nav-btn" data-sim-tab="transactions" type="button">
+                  <span class="sim-nav-icon" aria-hidden="true">🧾</span>
+                  <span>Sales</span>
+                </button>
+                <button class="sim-nav-btn" data-sim-tab="credit" type="button">
+                  <span class="sim-nav-icon" aria-hidden="true">🤝</span>
+                  <span>Credit</span>
+                </button>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Built for Everyday Store Owners</span>
+          <h2>Everything your tindahan needs, nothing to slow you down</h2>
+          <p>Lightweight enough for everyday Android phones and designed so anyone behind the counter can learn it in minutes.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Fast Counter Checkout</h3>
+            <p>Most frequently sold items automatically rise to the top of your Order screen. Tap items, apply optional discounts, and compute exact change immediately.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📷</div>
+            <h3>Offline Camera Barcode Scanner</h3>
+            <p>Scan product barcodes instantly with your phone camera powered by on-device ML Kit. Unlimited scans, zero internet needed, no external scanner required.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Split &amp; Digital Payments</h3>
+            <p>Accept Cash, GCash, Maya, Bank Transfer, Credit (<em>Utang</em>), or combine two methods in a Split Payment&mdash;with optional photo proof attachments.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📦</div>
+            <h3>Smart Inventory Tracking</h3>
+            <p>See live remaining stock on every item card, block overselling out-of-stock goods, detect duplicate entries, and turn off tracking for items like ice.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🤝</div>
+            <h3>Utang / Credit Tracker</h3>
+            <p>Replace paper notebooks with a clean digital credit ledger. Record partial or full repayments, view full customer history, and track total receivables.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🖨️</div>
+            <h3>Reports &amp; Thermal Receipts</h3>
+            <p>View daily or date-range sales, 12-month trends, fast/slow movers, export PDF reports, and print on 58mm or 80mm Bluetooth &amp; USB OTG thermal printers.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step-by-Step How-To Guides -->
+    <section class="section section-tinted" id="guides">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Training &amp; Onboarding Guides</span>
+          <h2>How to use Sari POS step by step</h2>
+          <p>Share these quick workflows with family members or store helpers. Every guide matches the built-in Sari POS tutorial.</p>
+        </div>
+
+        <div class="guides-grid">
+          <article class="guide-card">
+            <div class="guide-head">
+              <span class="guide-badge">GUIDE 1</span>
+              <h3>Add Items &amp; Categories</h3>
+            </div>
+            <ol class="guide-list">
+              <li>Tap <strong>Inventory</strong> on the bottom navigation bar.</li>
+              <li>Tap <strong>+ Category</strong> first to organize products (e.g., Drinks, Snacks, Noodles, Canned Goods).</li>
+              <li>Tap <strong>+ Item</strong> and enter the Item Name, Selling Price, and unit (<em>pc, sachet, bottle, pack, can, bundle, box, case</em>).</li>
+              <li>Optional: Scan the barcode with your camera, set Initial Stock, or toggle <strong>Turn off stock tracking</strong> for items like ice.</li>
+              <li>Tap <strong>Save</strong> (or <em>Save &amp; add another</em>) and the product immediately appears on the Order screen.</li>
+            </ol>
+            <button class="btn btn-secondary btn-sm launch-mission-btn" data-launch-mission="inventory" type="button">
+              Try Guide 1 in Live Demo →
+            </button>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-head">
+              <span class="guide-badge">GUIDE 2</span>
+              <h3>Take an Order &amp; Checkout</h3>
+            </div>
+            <ol class="guide-list">
+              <li>Open the <strong>Order</strong> tab. Your top-selling items automatically appear first.</li>
+              <li>Tap any product card to add it to the basket, or tap the <strong>Barcode Scanner</strong> button to scan items quickly.</li>
+              <li>Tap the blue <strong>Basket / Pay</strong> bar at the bottom to review quantities or apply a discount.</li>
+              <li>Pick a payment method: <strong>Cash, GCash, Maya, Bank Transfer, Credit</strong>, or <strong>Split Payment</strong> (attach a screenshot/photo proof for digital payments).</li>
+              <li>Tap <strong>Complete Payment</strong> to generate the receipt and automatically deduct sold stock.</li>
+            </ol>
+            <button class="btn btn-secondary btn-sm launch-mission-btn" data-launch-mission="cash" type="button">
+              Try Guide 2 in Live Demo →
+            </button>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-head">
+              <span class="guide-badge">GUIDE 3</span>
+              <h3>Manage Creditors (Utang) &amp; Payments</h3>
+            </div>
+            <ol class="guide-list">
+              <li>Tap <strong>Credit</strong> at the bottom bar, then tap <strong>+ Add</strong> in the top right.</li>
+              <li>Enter the customer's Name (plus optional Phone Number and Note) and tap <strong>Save</strong>.</li>
+              <li>At checkout, choose <strong>Credit</strong> (or Split Payment → Credit), select the customer, and complete the order&mdash;their balance updates automatically.</li>
+              <li>When they pay back (partial or full), open their name in the Credit list, tap <strong>Make payment</strong>, enter the amount and method, and save.</li>
+            </ol>
+            <button class="btn btn-secondary btn-sm launch-mission-btn" data-launch-mission="credit" type="button">
+              Try Guide 3 in Live Demo →
+            </button>
+          </article>
+
+          <article class="guide-card">
+            <div class="guide-head">
+              <span class="guide-badge">GUIDE 4</span>
+              <h3>Restocking, Reports &amp; Local Backups</h3>
+            </div>
+            <ol class="guide-list">
+              <li><strong>Restocking:</strong> Go to <em>Inventory → + Stock</em> to record new deliveries and optionally update prices (past sales keep their original prices).</li>
+              <li><strong>Sales Reports:</strong> Open <em>Transactions → View report</em> to inspect daily or custom date-range totals, 12-month trends, and fast/slow movers.</li>
+              <li><strong>Safe Backups:</strong> Export a local backup file anytime in <em>Settings → Backup and restore</em> (Pro includes automatic daily local backups).</li>
+              <li><strong>Receipts &amp; Printers:</strong> Connect 58mm/80mm Bluetooth or USB OTG thermal printers and add your custom store logo in Pro.</li>
+            </ol>
+            <button class="btn btn-secondary btn-sm launch-mission-btn" data-launch-mission="barcode" type="button">
+              Try Split Pay Demo →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Screenshots Showcase -->
+    <section class="section" id="screens">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Real Android App Screens</span>
+          <h2>Clean, uncluttered design in Light &amp; Dark Mode</h2>
+          <p>Click any screenshot below to inspect the actual Sari POS Android interface up close.</p>
+        </div>
+
+        <div class="screens-grid">
+          <figure class="screen-card" data-lightbox="assets/images/screenshots/01-welcome.png" data-caption="Welcome & Onboarding — Set up your store in under a minute with zero account sign-up.">
+            <img src="assets/images/screenshots/01-welcome.png" alt="Sari POS Welcome Screen" loading="lazy" />
+            <figcaption>
+              <strong>Quick Onboarding</strong>
+              <span>Ready in seconds, no login required</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-lightbox="assets/images/screenshots/02-order-screen.png" data-caption="Counter Order Screen — Visual item cards, live stock warnings, category filters, and floating Basket/Pay bar.">
+            <img src="assets/images/screenshots/02-order-screen.png" alt="Sari POS Order Screen" loading="lazy" />
+            <figcaption>
+              <strong>Order Counter</strong>
+              <span>Tap cards or scan barcodes fast</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-lightbox="assets/images/screenshots/03-items-inventory.png" data-caption="Inventory Management — Filter Available, Low Stock, and Unavailable products with instant restocking.">
+            <img src="assets/images/screenshots/03-items-inventory.png" alt="Sari POS Inventory Screen" loading="lazy" />
+            <figcaption>
+              <strong>Inventory &amp; Stock</strong>
+              <span>Color-coded stock status at a glance</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-lightbox="assets/images/screenshots/04-transactions.png" data-caption="Transactions Log — Daily or date-range totals broken down by Cash, GCash, Maya, Bank Transfer, and Credit.">
+            <img src="assets/images/screenshots/04-transactions.png" alt="Sari POS Transactions Screen" loading="lazy" />
+            <figcaption>
+              <strong>Transactions</strong>
+              <span>Breakdown by payment method</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-lightbox="assets/images/screenshots/05-reports.png" data-caption="Sales & Inventory Reports — 12-month sales trend chart plus Fast-Moving vs. Slow-Moving item insights.">
+            <img src="assets/images/screenshots/05-reports.png" alt="Sari POS Reports Screen" loading="lazy" />
+            <figcaption>
+              <strong>Visual Reports</strong>
+              <span>12-month trends &amp; top movers</span>
+            </figcaption>
+          </figure>
+
+          <figure class="screen-card" data-lightbox="assets/images/screenshots/06-credit.png" data-caption="Credit (Utang) List — Track total receivables, filter Unpaid vs Paid customers, and log partial payments.">
+            <img src="assets/images/screenshots/06-credit.png" alt="Sari POS Credit List Screen" loading="lazy" />
+            <figcaption>
+              <strong>Credit (Utang)</strong>
+              <span>Clear customer balances &amp; history</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Comparison -->
+    <section class="section section-tinted" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Simple, Honest Pricing</span>
+          <h2>Start free. Upgrade once&mdash;never pay monthly fees.</h2>
+          <p>Built for neighborhood store budgets. Unlock Pro with a single one-time Google Play purchase.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-top">
+              <span class="plan-label">FREE PLAN</span>
+              <div class="price-row">
+                <span class="price">₱0</span>
+                <span class="price-period">forever</span>
+              </div>
+              <p>Everything you need to start running a small counter offline.</p>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span> Up to 30 inventory items</li>
+              <li><span class="check">✓</span> Unlimited offline camera barcode scanning</li>
+              <li><span class="check">✓</span> Cash, GCash, Maya, Bank, Credit &amp; Split payments</li>
+              <li><span class="check">✓</span> Full Utang / Credit customer tracker</li>
+              <li><span class="check">✓</span> Free Reports access for your 1st month</li>
+              <li><span class="check">✓</span> Manual local backup &amp; restore</li>
+              <li><span class="check">✓</span> Light &amp; Dark Mode</li>
+            </ul>
+            <a class="btn btn-secondary btn-block" href="#demo">Try Free Workflow in Demo</a>
+          </div>
+
+          <div class="pricing-card pricing-card-pro">
+            <div class="pro-ribbon">ONE-TIME UNLOCK</div>
+            <div class="pricing-top">
+              <span class="plan-label">SARI POS PRO</span>
+              <div class="price-row">
+                <span class="price">₱249</span>
+                <span class="price-period">one-time &bull; no monthly fee</span>
+              </div>
+              <p>Full power for growing sari-sari stores, mini-groceries, and kiosks.</p>
+            </div>
+            <ul class="plan-features">
+              <li><span class="check">✓</span> <strong>Unlimited</strong> inventory items &amp; categories</li>
+              <li><span class="check">✓</span> <strong>Unlimited</strong> Reports + PDF export &amp; sharing</li>
+              <li><span class="check">✓</span> <strong>Custom store logo</strong> on receipts</li>
+              <li><span class="check">✓</span> <strong>58mm &amp; 80mm</strong> Bluetooth &amp; USB OTG thermal printing</li>
+              <li><span class="check">✓</span> <strong>Automatic daily</strong> local backup</li>
+              <li><span class="check">✓</span> <strong>100% ad-free</strong> counter experience</li>
+              <li><span class="check">✓</span> Automatic restore via Google Play Billing</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="mailto:tisoyapps@gmail.com?subject=Sari%20POS%20Inquiry">
+              Get Ready for Google Play
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2>Common questions from store owners</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does Sari POS really work without internet or mobile data?</summary>
+            <p>Yes! Your entire inventory, barcode scanner (on-device ML Kit), checkout counter, receipts, and credit ledger are stored locally on your Android phone using SQLite. You never need Wi-Fi or load to serve customers.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is my store sales and utang data private?</summary>
+            <p>100%. Tisoy Apps does not operate a cloud server and never reads or collects your store records. All business data stays on your device. Read our full <a href="privacy-policy.html">Privacy Policy</a> for details.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is Sari POS Pro really a one-time ₱249 payment?</summary>
+            <p>Yes! There are no recurring monthly or yearly subscriptions. Pay ₱249 once via Google Play Billing and Pro stays unlocked on your Google account, with automatic purchase restoration if you reinstall or switch phones.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What receipt printers work with Sari POS?</summary>
+            <p>Sari POS Pro supports standard <strong>58mm and 80mm ESC/POS thermal receipt printers</strong> over both Bluetooth and USB (OTG) cable&mdash;the popular affordable pocket printers widely sold in the Philippines.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I back up my store data or move to a new phone?</summary>
+            <p>Go to <strong>Settings → Backup and restore</strong> to export an offline backup file you can save to Google Drive, send to Messenger, or keep on an SD card. On your new phone, simply import that backup file to restore everything.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support Banner -->
+    <section class="section cta-banner-section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner-copy">
+            <h2>Have questions, feature requests, or store feedback?</h2>
+            <p>We build Sari POS closely with Filipino store owners. Reach out anytime and we'll be glad to help.</p>
+          </div>
+          <div class="cta-banner-actions">
+            <a class="btn btn-light btn-lg" href="mailto:tisoyapps@gmail.com">
+              ✉️ tisoyapps@gmail.com
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="privacy-policy.html">
+              Privacy Policy
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/app-icon.png" alt="Sari POS icon" width="32" height="32" />
+        <div>
+          <strong>Sari POS</strong>
+          <span>Fast Offline POS for Sari-Sari Stores &bull; by Tisoy Apps</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#demo">Live Demo</a>
+        <a href="#guides">How-To Guides</a>
+        <a href="#pricing">Pricing</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="mailto:tisoyapps@gmail.com">Contact</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Tisoy Apps. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden aria-modal="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="App screenshot preview" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="js/demo.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
